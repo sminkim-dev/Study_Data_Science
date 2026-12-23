@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+conda/
+
+# Jupyter Notebook checkpoints & runtime
+.ipynb_checkpoints/
+jupyter_execute/
+.jupyter/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data / model weights / large outputs (필요에 따라 조정)
+*.csv
+*.parquet
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Build / test / IDE artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
